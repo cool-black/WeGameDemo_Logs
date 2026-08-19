@@ -1,0 +1,6 @@
+# 客户端/服务端原始日志不入库（大文件、高频变更）
+/Client/
+/Server/
+
+# Python bytecode cache
+__pycache__/
